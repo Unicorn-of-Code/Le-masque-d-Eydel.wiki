@@ -10,7 +10,7 @@
 
 * **Dégâts :** 5
 * **Distance :** 10 tuiles
-* **cooldown:** 0,5s
+* **cooldown:** 0,1s
 
 ### 2. Soin 
 
@@ -37,7 +37,7 @@
 
 * **Dégâts:** 7
 * **Distance :** 6
-* **Cooldown:** O,5
+* **Cooldown:** O,1
 
 ### 2. Aura de feu qui inflige des dégats aux attaquants
 
@@ -67,7 +67,7 @@
 
 * **Dégats:** 4
 * **Angle:** 120°
-* **Cooldown:** 0,5s
+* **Cooldown:** 0,1s
 
 ### 2. Bouclier, rajoute des points d'armures
 
