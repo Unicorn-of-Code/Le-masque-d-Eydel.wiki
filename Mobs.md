@@ -10,22 +10,22 @@ Dégâts :3
 ## Combattants
 **PV:** 50
 ### Eau
-* Attaque distance traits d'eau
+1. **Attaque distance traits d'eau**
 * **Dégats:** 10
 * **Cooldown:** 1s
 ### Feu
-* Attaque corps à corps ciblée
+1. **Attaque corps à corps ciblée**
 ### Plante
-* Attaque corps à corps
+1. **Attaque corps à corps**
 
 ## Elite
 ### Eau
-* Attaque distance traits d'eau
-* Auto heal
+1. **Attaque distance traits d'eau**
+2. **Auto heal**
 ### Feu
-* Attaque corps à corps ciblée
-* AOE Degats
+1. **Attaque corps à corps ciblée**
+2. **AOE Degats**
 ### Plante
-* Attaque corps à corps
-* AOE stun
+1. **Attaque corps à corps**
+2. **AOE stun**
 ***
