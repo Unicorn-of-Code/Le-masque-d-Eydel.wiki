@@ -1,9 +1,19 @@
 # Elements
 
+## Caractéristiques
+* PV:100
+
 ## Eau
 1. Trait monocible distant
+* Dégâts : 5
+* Distance : 10 tuiles
+* cooldown: 0s
 2. Soin 
+* Soins: 33% en 3s
+* Cooldown: 10s
 3. Aoe dirigée qui explose au contact 
+* Distance max : taille de l'écran
+
 4. Vague qui parcourt l'écran avec une largeur définie dégâts + bump
 * _Passif contre feu: Ralentit les ennemis_
 
