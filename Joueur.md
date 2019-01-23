@@ -44,8 +44,20 @@
 
 ## Plante
 ### 1. Coup de fouet en cône fait des dégâts à tous les ennemis devant lui
+* **Dégats:** 4
+* **Angle:** 120°
+* **Cooldown:** 0
 ### 2. Bouclier, rajoute des points d'armures
+* **Points d'armure:** 20
+* **Durée:** 5s
+* **Cooldown:** 10 s
 ### 3. AOE en cercle Autour du personnage dégats + stun
+* **Dégats :** 3
+* **Durée de stun:** 3s
+* **Cooldown:** 10s
 ### 4. Buff de dégâts et de résistance sur une durée limitée
-### * _Passif sur Eau: Vol de vie_
+* **Durée:** 30s
+* **Dégats:** x1,5
+* **Dégats reçus:** x0,5 
+### * _Passif sur Eau: Vol de vie (10% des dégâts infligés)_
 
