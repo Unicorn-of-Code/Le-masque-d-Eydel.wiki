@@ -1,3 +1,5 @@
+
+***
 # Types de mobs
 ## Trashs
 **PV:** 10
@@ -26,3 +28,4 @@ Dégâts :3
 ### Plante
 * Attaque corps à corps
 * AOE stun
+***
