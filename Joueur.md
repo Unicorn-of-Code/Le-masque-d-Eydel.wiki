@@ -7,7 +7,7 @@
 ### 1. Trait monocible distant
 * **Dégâts :** 5
 * **Distance :** 10 tuiles
-* **cooldown:** 0s
+* **cooldown:** 0,5s
 ### 2. Soin 
 * **Soins:** 33% en 3s
 * **Cooldown:** 10s
@@ -20,12 +20,13 @@
 * **Dégâts:** 40
 * **Distance de bump:** 5 tuiles
 * **Cooldown:** 120s
-### * _Passif contre feu: Ralentit les ennemis_
+### * _Passif contre feu: Ralentit les ennemis (vitesse*50%)_
 
 ## Feu
 ### 1. Boule de feu mid-range
 * **Dégâts:** 7
 * **Distance :** 6
+* **Cooldown:** O,5
 ### 2. Aura de feu qui inflige des dégats aux attaquants
 * **Dégâts par coup donné:** 2
 * **Durée:** 6s
@@ -46,7 +47,7 @@
 ### 1. Coup de fouet en cône fait des dégâts à tous les ennemis devant lui
 * **Dégats:** 4
 * **Angle:** 120°
-* **Cooldown:** 0
+* **Cooldown:** 0,5s
 ### 2. Bouclier, rajoute des points d'armures
 * **Points d'armure:** 20
 * **Durée:** 5s
@@ -60,4 +61,9 @@
 * **Dégats:** x1,5
 * **Dégats reçus:** x0,5 
 ### * _Passif sur Eau: Vol de vie (10% des dégâts infligés)_
+
+### Dash
+* **Charges:** 3
+* **Cooldown:** 5s/charges
+* **Distance :** 4 tuiles
 
