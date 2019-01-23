@@ -20,7 +20,7 @@
 * **Dégâts:** 40
 * **Distance de bump:** 5 tuiles
 * **Cooldown:** 120s
-### * _Passif contre feu: Ralentit les ennemis (vitesse*50%)_
+### *_Passif contre feu: Ralentit les ennemis (vitesse 50%) pendant 2s_*
 
 ## Feu
 ### 1. Boule de feu mid-range
