@@ -1,7 +1,7 @@
 # Elements
 
 ## Caractéristiques
-* **PV:**100
+* **Points de Vie:** 100
 
 ## Eau
 ### 1. Trait monocible distant
