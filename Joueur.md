@@ -35,8 +35,12 @@
 * **Distance:** 2 tuiles
 * **Angle:** 120°
 * **Cooldown:** 9s
-### 4. Flammes sur tout l'écran qui fait des dégâts sur la durée
-### * _Passif contre plante: DOT_
+### 4. Flammes Autour du personnage qui fait des dégâts sur la durée
+* **Dégats:** 5/seconde
+* **Rayon:** 10
+* **Durée:** 7s
+* **Cooldown:** 120s
+### * _Passif contre plante: DOT (2 DPS|3s)_
 
 ## Plante
 ### 1. Coup de fouet en cône fait des dégâts à tous les ennemis devant lui
