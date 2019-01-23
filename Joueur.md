@@ -20,3 +20,5 @@
 3. AOE en cercle Autour du personnage dégats + stun
 4. Buff de dégâts et de résistance sur une durée limitée
 * _Passif sur Eau: Vol de vie_
+
+![](https://www.casimages.com/i/190123111933382727.jpg.html)
