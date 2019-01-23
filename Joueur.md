@@ -19,7 +19,7 @@
 ### 4. Vague qui parcourt l'écran avec une largeur définie dégâts + bump
 * **Dégâts:** 40
 * **Distance de bump:** 5 tuiles
-* _Passif contre feu: Ralentit les ennemis_
+### * _Passif contre feu: Ralentit les ennemis_
 
 ## Feu
 ### 1. Boule de feu mid-range
