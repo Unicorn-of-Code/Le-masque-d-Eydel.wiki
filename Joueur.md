@@ -13,3 +13,10 @@
 3. Cône de feu AOE
 4. Flammes sur tout l'écran qui fait des dégats sur la durée
 * _Passif contre plante: DOT_
+
+##Plante
+1. Coup de fouet en cône fait des dégâts à tous les ennemis devant lui
+2. Bouclier, rajoute des points d'armures
+3. AOE en cercle Autour du personnage dégats + stun
+4. Buff de dégâts et de résistance sur une durée limitée
+* _Passif sur Eau: Vol de vie_
