@@ -32,7 +32,7 @@ Dégâts :3
 * **Distance:** 7
 2. **Auto heal**
 * **Soins:** 30%
-* **Cooldown:**10s
+* **Cooldown:** 10s
 ### Feu
 1. **Attaque corps à corps ciblée**
 * **Dégats:** 20
