@@ -12,9 +12,13 @@
 * **Soins:** 33% en 3s
 * **Cooldown:** 10s
 ### 3. Aoe dirigée qui explose au contact 
-* Distance max : taille de l'écran
-
+* **Distance max :** taille de l'écran
+* **Rayon :** 5 tuiles
+* **dégâts par mobs:** 10
+* **Cooldown:** 10s
 ### 4. Vague qui parcourt l'écran avec une largeur définie dégâts + bump
+* **Dégâts:** 40
+* **Distance de bump:** 5 tuiles
 * _Passif contre feu: Ralentit les ennemis_
 
 ## Feu
